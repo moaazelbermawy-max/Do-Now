@@ -1,0 +1,23 @@
+.share-tech-regular {
+    font-family: "Share Tech", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+}
+body{
+    color: #0C1618;
+    background-color: #FAF4D3;
+    font-family: share tech, sans-serif;
+
+}
+
+h1{
+    background-color: #004643;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+.red{
+    font-family: share tech, sans-serif;
+    color: red;
+}
+
