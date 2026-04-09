@@ -5,6 +5,8 @@
 
 }
 body{
+    padding: 2%;
+    margin:0;
     color: #0C1618;
     background-color: #FAF4D3;
     font-family: share tech, sans-serif;
@@ -12,12 +14,39 @@ body{
 }
 
 h1{
+    padding: 2%;
+    margin: 0;
     background-color: #004643;
     color: rgb(255, 255, 255);
     text-align: center;
 }
-.red{
+.rojo{
     font-family: share tech, sans-serif;
     color: red;
 }
-
+.border{
+    border-style: dotted;
+    border: color(0, 0, 0);
+    padding:2%
+}
+.A{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    margin: 5px;
+    display: inline;
+}
+.B{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    margin: 5px;
+    display: inline;
+}
+.C{
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+    margin: 5px;
+    display: inline;
+}
